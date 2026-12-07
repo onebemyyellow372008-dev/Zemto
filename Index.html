@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BASIC WEBSITE</title>
+  <!-- FIXED LINK - old 7.3.1 removed -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+  *{margin:0; padding:0; box-sizing:border-box;}
+
+    header{
+      background-color:#00042C;
+      text-align:center;
+      font-weight:bolder;
+      padding:25px;
+      color:white;
+      font-size:22px;
+    }
+    nav{
+      background-color:#02084C;
+      width:100%;
+    }
+    nav a{
+      border: 1px solid white;
+      border-radius: 12px;
+      padding: 5px 10px;
+      display:inline-block;
+    }
+    nav ul{
+      background-color:#02084C;
+      list-style:none;
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+    nav ul li{
+      padding:12px 8px;
+      margin:0;
+    }
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+    }
+    nav ul li a i{
+      color:#FFC107;
+      margin-right:6px;
+    }
+  .food{ text-align:center; padding:15px; }
+  .food-box{ display:flex; gap:12px; flex-wrap:wrap; justify-content:center; }
+  .food-card{ width:160px; border:1px solid #ddd; border-radius:10px; padding-bottom:10px; background:white; }
+  .food-card img{ width:100%; height:110px; object-fit:cover; border-radius:10px 10px 0 0; }
+  .food-card h3{ font-size:15px; margin:6px 0 2px; }
+  .food-card h3 i{ color:#FF6B00; margin-right:4px; }
+  .food-card p{ color:green; font-weight:bold; font-size:14px; margin:2px; }
+  .food-card button{ background:black; color:white; border:none; padding:5px 12px; border-radius:5px; font-size:13px; }
+
+  /* PHOTO */
+  .main-photo{ text-align:center; margin:15px; }
+  .main-photo img{ width:95%; max-width:600px; height:220px; object-fit:cover; border-radius:12px; }
+
+  .home-text{ margin:10px 15px; text-align:center; line-height:1.6; }
+  .about-box{ margin:15px; text-align:center; line-height:1.6; }
+  .contact-box{ text-align:center; padding:15px; }
+  .contact-box p{ margin:8px; }
+
+  /* FLOATING BUTTONS */
+  .whatsapp-btn{ position:fixed; bottom:20px; right:20px; z-index:100; }
+  .whatsapp-btn i{ font-size:52px; color:#25D366; background:white; border-radius:50%; }
+  .home-btn{ position:fixed; bottom:20px; left:20px; z-index:100; background:#02084C; color:white; padding:13px 15px; border-radius:50%; }
+  footer{ background:#00042C; color:white; text-align:center; padding:15px; margin-top:15px; }
+</style>
+</head>
+<body>
+  <header><i class="fa-solid fa-store" style="color:#FFC107;"></i> PRACTICAL WEBSITE</header>
+
+  <nav>
+    <ul>
+      <li><a href="#home"><i class="fa-solid fa-house"></i>home</a></li>
+      <li><a href="#shop"><i class="fa-solid fa-burger"></i>services</a></li>
+      <li><a href="#contact"><i class="fa-solid fa-phone"></i>contact</a></li>
+      <li><a href="#about"><i class="fa-solid fa-circle-info"></i>about</a></li>
+    </ul>
+  </nav>
+
+<section id="home">
+  <!-- PHOTO -->
+  <div class="main-photo">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80">
+    <h2 style="margin-top:8px;">Welcome to ZEMTO</h2>
+  </div>
+  <div class="home-text">ZEMTO is a simple, fast and practical website made for everyone who loves easy shopping and clear information. Here you can explore our best services, discover new products, and find everything you need in one place without any confusion. Our main goal is to give you quality, trust and best price with a smooth and enjoyable experience. Whether you are visiting from your mobile or computer, ZEMTO is designed to work fast, look beautiful and feel easy to use. We believe in honesty, good customer service and making every visitor happy. From latest updates to best offers, ZEMTO always tries to bring something new and useful for you. So stay connected with us, explore our website, and enjoy a simple, safe and smart online experience with ZEMTO - where quality meets trust.</div>
+</section><br />
+
+<section class="food" id="shop">
+  <h2><i class="fa-solid fa-utensils"></i> Our Best Food</h2>
+  <br>
+  <div class="food-box">
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80">
+      <h3><i class="fa-solid fa-burger"></i>Zinger Burger</h3>
+      <p>Rs 450</p>
+      <button><i class="fa-solid fa-cart-shopping"></i> Order Now</button>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&q=80">
+      <h3><i class="fa-solid fa-pizza-slice"></i>Chicken Pizza</h3>
+      <p>Rs 999</p>
+      <button><i class="fa-solid fa-cart-shopping"></i> Order Now</button>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&q=80">
+      <h3><i class="fa-solid fa-bowl-rice"></i>Chicken Biryani</h3>
+      <p>Rs 350</p>
+      <button><i class="fa-solid fa-cart-shopping"></i> Order Now</button>
+    </div>
+
+    <div class="food-card">
+      <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?w=400&q=80">
+      <h3><i class="fa-solid fa-utensils"></i>Crispy Fries</h3>
+      <p>Rs 250</p>
+      <button><i class="fa-solid fa-cart-shopping"></i> Order Now</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <hr>
+  <div class="contact-box">
+    <h2><i class="fa-solid fa-phone"></i> Contact Us</h2><br>
+    <p><i class="fa-brands fa-whatsapp" style="color:#25D366;"></i> WhatsApp: 0300-1234567</p>
+    <p><i class="fa-solid fa-phone"></i> Phone: 0300-1234567</p>
+    <p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p>
+    <p><i class="fa-solid fa-envelope"></i> zemto@gmail.com</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-box">
+    <h2><i class="fa-solid fa-circle-info"></i> About Us</h2><br>
+    <div>ZEMTO is a practical and modern website created with a simple idea - to make online shopping and information easy for everyone. We started ZEMTO with a dream to build a place where people can find quality products, best services and useful information in one place, without any confusion. Our team believes that a good website should be fast, clean, safe and easy to use for every person, whether they are using a mobile or a computer. At ZEMTO, we focus on honesty, trust and customer happiness. We carefully select our products, keep our prices fair, and always try to give our visitors the best experience. We are not just a website, we are a growing family that wants to learn, improve and serve you better every day. Our mission is to become a trusted name where quality meets trust, and where every visitor feels welcome. Thank you for visiting ZEMTO and being a part of our journey.</div>
+  </div>
+</section>
+
+<!-- FLOATING HOME + WHATSAPP -->
+<a class="home-btn" href="#home"><i class="fa-solid fa-house"></i></a>
+<a class="whatsapp-btn" href="https://wa.me/923001234567" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+
+<footer>© 2026 ZEMTO - All Rights Reserved</footer>
+</body>
+</html>
